@@ -1,0 +1,264 @@
+* {
+   padding: 0;
+   margin: 0;
+}
+
+body {
+   margin-left: 15%;
+   margin-right: 15%;
+}
+.container{
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+}
+.col1st{
+
+   width: 25%;
+}
+.col2nd{
+   width: 75%;
+   min-height: 100vh;
+}
+.navbar{
+   display: flex;
+   flex-direction: column;
+}
+.opt{
+   display: flex;
+   flex-direction: row;
+   gap: 15px;
+   padding-top: 4px;
+}
+a:link{
+   color: rgb(21, 141, 115);
+}
+a:visited{
+   color: rgb(12, 79, 64);
+}
+a:hover{
+   color: rgb(9, 59, 48);
+   font-weight: bold;
+}
+a{
+   text-decoration: none;
+}
+.navIcon>img{
+   width: 35px;
+}
+.contact{
+   display: flex;
+   margin-top: 40px;
+}
+.pad-top{
+   padding-top: 5px;
+   padding-bottom: 5px;
+}
+button{
+   padding: 5px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 200px;
+   gap: 5px;
+}
+.text-trans{
+   text-transform: uppercase;
+   text-decoration: underline dashed black;
+}
+button>img{
+   width: 20px;
+}
+.contact{
+   display: flex;
+   flex-direction: column;
+}
+.carrier>img{
+   width: 100%;
+}
+.carrier{
+   display: flex;
+   position: relative;
+}
+.central-lines{
+   position: absolute;
+   top: 50%;
+   display: flex;
+   flex-direction: column;
+   flex-wrap: wrap;
+}
+#bgWhite{
+   background-color: white;
+   padding: 10px;
+}
+#bgblack{
+   background-color: rgba(6, 6, 6, 0.934);
+   padding: 10px;
+   color: white;
+}
+.box{
+   display: flex;
+   flex-direction: row;
+   position: absolute;
+   bottom: 0%;
+   width: 100%;
+   background-color: #d9efec; 
+   height: 10vh;
+   /* border: 3px solid #436d67; */
+}
+.box>div{
+   display: flex;
+   position: center;
+   border: 3px solid #436d67;
+   width: 25%;
+   justify-content: center;
+   color: #344643;
+}
+.each{
+   display: flex;
+   flex-direction: column;
+   text-align: center;
+}
+.icon>img{
+   width: 20px;
+}
+.por2{
+   padding: 10px;
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   /* gap: 2px; */
+   justify-content: space-between;
+}
+.icon{
+   width: 3%;
+}
+.data{
+   width: 54%;
+}
+.sign-up{
+   width: 20%;
+}
+.sign-up>input{
+   width: 160px;
+   height: 30px;
+}
+.subscribe{
+   width: 17%;
+}
+.subscribe>button{
+   width: 100px;
+   height: 30px;
+}
+.subscribe>button{
+   width: 100px;
+   background-image: linear-gradient(to right, rgb(22, 130, 107), rgb(97, 193, 166), rgb(121, 148, 142)); 
+}
+.por3{
+   display: flex;
+   flex-wrap: wrap;
+   flex-direction: row;
+   justify-content: space-between;
+}
+.port{
+   width: 21%;
+   height: 20vh;
+}
+.port>img{
+   width: 100%;
+   height: 65%;
+}
+.textTrans{
+   text-transform: capitalize;
+   color: rgb(21, 141, 115);
+}
+@media only screen and (max-width: 900px) {
+   .col1st{
+      width: 100%;
+   }
+   .main{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+/* justify-content: center; */
+text-align: center;
+   }
+   .logo>img{
+      width: 100px;
+   }
+   .navbar{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+   }
+   .opt{
+      display: flex;
+      flex-direction: column;
+
+      /* justify-content: space-between; */
+   }
+ .contact{
+   display: none;
+ }
+ .col2nd{
+   width: 100%;
+ }
+ .central-lines{
+   position: absolute;
+   right: 0px;
+ }
+ .por2{
+   justify-content: center;
+   position: center;
+ }
+ .icon{
+   width: 10%;
+}
+.data{
+   width: 87%;
+}
+.sign-up{
+   width: 68%;
+}
+.sign-up>input{
+   width: 160px;
+}
+.subscribe{
+   width: 27%;
+}
+.port{
+   width: 45%;
+   height: auto;
+}
+}
+@media only screen and (max-width: 600px) {
+   .main{
+      display: flex;
+      flex-direction: column-reverse;
+      flex-wrap: wrap;
+   }
+   .navbar{
+      width: 100%;
+   }
+   .logo{
+      width: 100%;
+   }
+   .navIcon{
+      display: none;
+   }
+   .col2nd{
+      width: 100%;
+   }
+ .box{
+   display: none;
+ }
+ #bgWhite{
+   background-color: rgba(255, 255, 255, 0.586);
+ }
+ #bgblack{
+   background-color: rgba(0, 0, 0, 0.27);
+ }
+ .port{
+   width: 95%;
+}
+}
